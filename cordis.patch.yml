@@ -1,0 +1,3 @@
+- insert:
+    - id: short-output-guard
+      name: '@local/dsh-short-output-guard'
